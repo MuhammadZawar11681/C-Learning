@@ -1,0 +1,14 @@
+D:\C# Learning\Task1Hello\bin\Debug\net10.0\Task1Hello.exe
+D:\C# Learning\Task1Hello\bin\Debug\net10.0\Task1Hello.deps.json
+D:\C# Learning\Task1Hello\bin\Debug\net10.0\Task1Hello.runtimeconfig.json
+D:\C# Learning\Task1Hello\bin\Debug\net10.0\Task1Hello.dll
+D:\C# Learning\Task1Hello\bin\Debug\net10.0\Task1Hello.pdb
+D:\C# Learning\Task1Hello\obj\Debug\net10.0\Task1Hello.GeneratedMSBuildEditorConfig.editorconfig
+D:\C# Learning\Task1Hello\obj\Debug\net10.0\Task1Hello.AssemblyInfoInputs.cache
+D:\C# Learning\Task1Hello\obj\Debug\net10.0\Task1Hello.AssemblyInfo.cs
+D:\C# Learning\Task1Hello\obj\Debug\net10.0\Task1Hello.csproj.CoreCompileInputs.cache
+D:\C# Learning\Task1Hello\obj\Debug\net10.0\Task1Hello.dll
+D:\C# Learning\Task1Hello\obj\Debug\net10.0\refint\Task1Hello.dll
+D:\C# Learning\Task1Hello\obj\Debug\net10.0\Task1Hello.pdb
+D:\C# Learning\Task1Hello\obj\Debug\net10.0\Task1Hello.genruntimeconfig.cache
+D:\C# Learning\Task1Hello\obj\Debug\net10.0\ref\Task1Hello.dll

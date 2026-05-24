@@ -1,0 +1,14 @@
+D:\C# Learning\Task2GuessingGame\bin\Debug\net10.0\Task2GuessingGame.exe
+D:\C# Learning\Task2GuessingGame\bin\Debug\net10.0\Task2GuessingGame.deps.json
+D:\C# Learning\Task2GuessingGame\bin\Debug\net10.0\Task2GuessingGame.runtimeconfig.json
+D:\C# Learning\Task2GuessingGame\bin\Debug\net10.0\Task2GuessingGame.dll
+D:\C# Learning\Task2GuessingGame\bin\Debug\net10.0\Task2GuessingGame.pdb
+D:\C# Learning\Task2GuessingGame\obj\Debug\net10.0\Task2GuessingGame.GeneratedMSBuildEditorConfig.editorconfig
+D:\C# Learning\Task2GuessingGame\obj\Debug\net10.0\Task2GuessingGame.AssemblyInfoInputs.cache
+D:\C# Learning\Task2GuessingGame\obj\Debug\net10.0\Task2GuessingGame.AssemblyInfo.cs
+D:\C# Learning\Task2GuessingGame\obj\Debug\net10.0\Task2GuessingGame.csproj.CoreCompileInputs.cache
+D:\C# Learning\Task2GuessingGame\obj\Debug\net10.0\Task2GuessingGame.dll
+D:\C# Learning\Task2GuessingGame\obj\Debug\net10.0\refint\Task2GuessingGame.dll
+D:\C# Learning\Task2GuessingGame\obj\Debug\net10.0\Task2GuessingGame.pdb
+D:\C# Learning\Task2GuessingGame\obj\Debug\net10.0\Task2GuessingGame.genruntimeconfig.cache
+D:\C# Learning\Task2GuessingGame\obj\Debug\net10.0\ref\Task2GuessingGame.dll

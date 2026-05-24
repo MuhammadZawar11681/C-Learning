@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Task1Hello/Task1Hello.csproj" />
+  <Project Path="Task2GuessingGame/Task2GuessingGame.csproj" />
+</Solution>
